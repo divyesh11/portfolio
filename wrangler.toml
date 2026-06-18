@@ -1,0 +1,6 @@
+name = "divyesh-portfolio"
+compatibility_date = "2024-01-01"
+pages_build_output_dir = "public"
+
+[vars]
+GROQ_MODEL = "llama-3.3-70b-versatile"

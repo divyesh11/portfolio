@@ -1,0 +1,23 @@
+{
+  "name": "divyesh-portfolio",
+  "version": "1.0.0",
+  "description": "Divyesh Jivani — Android Engineer Portfolio",
+  "private": true,
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "dev": "wrangler pages dev public --binding GROQ_API_KEY=$GROQ_API_KEY --compatibility-date 2024-01-01",
+    "deploy": "wrangler pages deploy public --project-name divyesh-portfolio",
+    "typecheck": "tsc --noEmit",
+    "tail": "wrangler pages deployment tail"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20241218.0",
+    "typescript": "^5.4.5",
+    "wrangler": "^3.80.0"
+  },
+  "dependencies": {
+    "groq-sdk": "^0.7.0"
+  }
+}

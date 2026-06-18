@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Divyesh Jivani — Resume</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;900&family=IBM+Plex+Mono:wght@400;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet"/>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{font-size:14px}
+body{font-family:'Inter',sans-serif;background:#f8faff;color:#0d1b3e;padding:2rem}
+a{color:#1d4ed8;text-decoration:none}
+ul{list-style:none}
+.page{
+  max-width:800px;margin:0 auto;background:white;
+  border:1px solid rgba(29,78,216,0.15);border-radius:16px;
+  padding:3rem;box-shadow:0 8px 40px rgba(29,78,216,0.1);
+}
+.print-bar{
+  max-width:800px;margin:0 auto 1rem;display:flex;justify-content:space-between;align-items:center;
+}
+.print-btn{
+  padding:0.5rem 1.25rem;border-radius:8px;background:#1d4ed8;color:white;
+  font-family:'Inter',sans-serif;font-size:0.85rem;font-weight:600;border:none;cursor:pointer;
+  transition:background 0.2s;
+}
+.print-btn:hover{background:#3b82f6}
+.back-link{font-size:0.85rem;color:#1d4ed8;font-weight:500}
+
+/* Header */
+.resume-header{display:flex;justify-content:space-between;align-items:flex-start;gap:2rem;margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:2px solid #dbeafe}
+.resume-name{font-family:'Outfit',sans-serif;font-size:2rem;font-weight:900;letter-spacing:-0.04em;color:#0d1b3e;margin-bottom:0.25rem}
+.resume-title{font-size:0.95rem;color:#1d4ed8;font-weight:600;margin-bottom:0.5rem}
+.resume-contact{display:flex;flex-wrap:wrap;gap:0.35rem 1rem;font-size:0.75rem;color:#64748b;font-family:'IBM Plex Mono',monospace}
+.resume-contact a{color:#1d4ed8}
+.resume-stats{display:flex;flex-direction:column;gap:0.375rem;text-align:right;flex-shrink:0}
+.stat{font-family:'IBM Plex Mono',monospace;font-size:0.75rem}
+.stat strong{color:#1d4ed8;font-size:0.95rem}
+
+/* Sections */
+.r-section{margin-bottom:1.5rem}
+.r-title{
+  font-family:'IBM Plex Mono',monospace;font-size:0.65rem;font-weight:600;
+  letter-spacing:0.12em;text-transform:uppercase;color:#1d4ed8;
+  padding-bottom:0.375rem;border-bottom:1px solid #dbeafe;margin-bottom:0.875rem;
+}
+/* Experience */
+.r-exp{margin-bottom:1.1rem}
+.r-exp-header{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:0.25rem;margin-bottom:0.15rem}
+.r-company{font-weight:700;font-size:0.9rem}
+.r-period{font-family:'IBM Plex Mono',monospace;font-size:0.7rem;color:#64748b}
+.r-role{font-size:0.85rem;font-weight:600;color:#1d4ed8;margin-bottom:0.375rem}
+.r-bullets{padding-left:0}
+.r-bullet{font-size:0.8rem;line-height:1.5;color:#374151;padding-left:1rem;position:relative;margin-bottom:0.25rem}
+.r-bullet::before{content:'→';position:absolute;left:0;color:#1d4ed8;font-size:0.7rem;top:0.07em}
+.r-bullet strong{color:#0d1b3e}
+
+/* Projects */
+.r-proj-grid{display:grid;grid-template-columns:1fr 1fr;gap:0.75rem}
+.r-proj{border:1px solid #dbeafe;border-radius:8px;padding:0.75rem}
+.r-proj-name{font-weight:700;font-size:0.875rem;margin-bottom:0.2rem}
+.r-proj-desc{font-size:0.775rem;color:#64748b;line-height:1.45;margin-bottom:0.375rem}
+.r-proj-meta{display:flex;flex-wrap:wrap;gap:0.35rem}
+.r-tag{padding:0.15rem 0.45rem;border-radius:999px;font-size:0.65rem;font-weight:500;background:#f0f6ff;color:#1d4ed8;border:1px solid #dbeafe;font-family:'IBM Plex Mono',monospace}
+
+/* Skills */
+.r-skills-grid{display:grid;grid-template-columns:auto 1fr;gap:0.375rem 1rem;align-items:baseline}
+.r-skill-cat{font-size:0.75rem;font-weight:600;color:#0d1b3e;white-space:nowrap}
+.r-skill-val{font-size:0.775rem;color:#374151}
+
+/* CP */
+.r-cp{display:grid;grid-template-columns:repeat(3,1fr);gap:0.5rem;margin-bottom:0.75rem}
+.r-cp-card{border:1px solid #dbeafe;border-radius:6px;padding:0.5rem 0.75rem;text-align:center}
+.r-cp-platform{font-size:0.7rem;color:#64748b;font-family:'IBM Plex Mono',monospace;margin-bottom:0.15rem}
+.r-cp-rating{font-family:'Outfit',sans-serif;font-size:1rem;font-weight:800;color:#1d4ed8}
+.r-cp-detail{font-size:0.65rem;color:#64748b}
+.r-ach-item{font-size:0.8rem;line-height:1.5;color:#374151;padding-left:1rem;position:relative;margin-bottom:0.2rem}
+.r-ach-item::before{content:'🏆';position:absolute;left:0;font-size:0.65rem;top:0.15em}
+
+/* Education */
+.r-edu{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.5rem}
+.r-edu-degree{font-weight:700;font-size:0.875rem}
+.r-edu-inst{font-size:0.8rem;color:#1d4ed8;font-weight:600}
+.r-edu-meta{font-family:'IBM Plex Mono',monospace;font-size:0.7rem;color:#64748b}
+.r-edu-gpa{font-family:'IBM Plex Mono',monospace;font-weight:600;color:#1d4ed8;font-size:1rem;text-align:right}
+
+@media print{
+  body{background:white;padding:0}
+  .page{box-shadow:none;border:none;border-radius:0;padding:1.5cm}
+  .print-bar{display:none}
+}
+</style>
+</head>
+<body>
+<div class="print-bar">
+  <a href="/" class="back-link">← Back to portfolio</a>
+  <button class="print-btn" onclick="window.print()">Print / Save PDF</button>
+</div>
+<div class="page">
+  <!-- Header -->
+  <div class="resume-header">
+    <div>
+      <div class="resume-name">Divyesh Jivani</div>
+      <div class="resume-title">Android Software Engineer</div>
+      <div class="resume-contact">
+        <a href="mailto:divyeshjivani000@gmail.com">divyeshjivani000@gmail.com</a>
+        <span>+91 93283 30033</span>
+        <a href="https://linkedin.com/in/divyesh-jivani" target="_blank">linkedin.com/in/divyesh-jivani</a>
+        <a href="https://github.com/divyesh11" target="_blank">github.com/divyesh11</a>
+        <span>Bangalore, India</span>
+      </div>
+    </div>
+    <div class="resume-stats">
+      <div class="stat"><strong>3+</strong> yrs exp</div>
+      <div class="stat"><strong>500K+</strong> MAU</div>
+      <div class="stat"><strong>2100+</strong> problems</div>
+      <div class="stat"><strong>4.4★</strong> Play Store</div>
+    </div>
+  </div>
+
+  <!-- Experience -->
+  <div class="r-section">
+    <div class="r-title">Experience</div>
+    <div class="r-exp">
+      <div class="r-exp-header">
+        <span class="r-company">Eka Care</span>
+        <span class="r-period">Oct 2025 – Present · Bangalore</span>
+      </div>
+      <div class="r-role">Software Engineer II</div>
+      <ul class="r-bullets">
+        <li class="r-bullet">Led architecture and development of <strong>EkaScribe</strong> from scratch using Clean Architecture + MVVM, building a scalable multi-module app with clear separation of Data, Domain, and Presentation layers.</li>
+        <li class="r-bullet">Built the <strong>Med-Assist SDK</strong> and <strong>EkaScribe SDK</strong>, enabling AI-powered appointment booking, medical query handling, and structured prescription generation from doctor–patient conversations.</li>
+        <li class="r-bullet">Set up complete <strong>CI/CD pipeline</strong> with Bitrise and GitHub Actions, streamlining testing and releases.</li>
+      </ul>
+    </div>
+    <div class="r-exp">
+      <div class="r-exp-header">
+        <span class="r-company">Eka Care</span>
+        <span class="r-period">Oct 2024 – Sep 2025 · Bangalore</span>
+      </div>
+      <div class="r-role">Software Engineer I</div>
+      <ul class="r-bullets">
+        <li class="r-bullet">Developed an optimized <strong>on-device OCR pipeline</strong> with FTS indexing, enabling fast medical record search for <strong>500K+ monthly active users</strong>.</li>
+        <li class="r-bullet">Implemented on-device <strong>audio quality detection</strong>, reducing poor-quality recordings by 70%.</li>
+        <li class="r-bullet">Designed <strong>offline-first workflows</strong> using Room + FTS, reducing backend dependency for core user journeys.</li>
+        <li class="r-bullet">Improved production stability to <strong>99.8% crash-free sessions</strong> through better lifecycle management and Compose state handling.</li>
+      </ul>
+    </div>
+    <div class="r-exp">
+      <div class="r-exp-header">
+        <span class="r-company">Delta Software Pvt. Ltd.</span>
+        <span class="r-period">Jul 2023 – Oct 2024 · Gurugram</span>
+      </div>
+      <div class="r-role">Software Engineer</div>
+      <ul class="r-bullets">
+        <li class="r-bullet">Migrated legacy Cordova app to <strong>Kotlin-native Android app</strong>, improving location accuracy from 71% to <strong>96.3%</strong> and eliminating third-party location service costs.</li>
+        <li class="r-bullet">Implemented <strong>Foreground Services</strong> for continuous, high-accuracy real-time location tracking throughout trips.</li>
+        <li class="r-bullet">Formulated <strong>route optimization POC</strong> achieving <strong>19.2% operational cost savings</strong> by eliminating redundant routes.</li>
+        <li class="r-bullet">Designed <strong>on-device over-speeding alert system</strong>, resulting in a 35% reduction in over-speeding incidents.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Projects -->
+  <div class="r-section">
+    <div class="r-title">Projects</div>
+    <div class="r-proj-grid">
+      <div class="r-proj">
+        <div class="r-proj-name">Cylo — Period & Cycle Tracker</div>
+        <div class="r-proj-desc">Offline-first menstrual health app for period prediction, fertility tracking, and AI-powered insights. 100K+ users, 4.4★, multi-country.</div>
+        <div class="r-proj-meta">
+          <span class="r-tag">Kotlin</span><span class="r-tag">Jetpack Compose</span><span class="r-tag">RoomDB</span><span class="r-tag">Firebase</span>
+          <a href="https://play.google.com/store/apps/details?id=cylo.care" target="_blank" class="r-tag" style="color:#1d4ed8">Play Store ↗</a>
+        </div>
+      </div>
+      <div class="r-proj">
+        <div class="r-proj-name">TheSecureNote</div>
+        <div class="r-proj-desc">Browser-based zero-knowledge encrypted notepad. AES-256-GCM + PBKDF2, no signup required, unlimited sections, Cloudflare edge.</div>
+        <div class="r-proj-meta">
+          <span class="r-tag">JavaScript</span><span class="r-tag">AES-256-GCM</span><span class="r-tag">Cloudflare</span>
+          <a href="https://thesecurenote.com" target="_blank" class="r-tag" style="color:#1d4ed8">Live Site ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Skills -->
+  <div class="r-section">
+    <div class="r-title">Skills</div>
+    <div class="r-skills-grid">
+      <span class="r-skill-cat">Languages</span>
+      <span class="r-skill-val">Kotlin, Java, C++/C, SQLite, JavaScript</span>
+      <span class="r-skill-cat">Technologies</span>
+      <span class="r-skill-val">Jetpack Compose, Kotlin Multiplatform, Firebase, MVVM, RoomDB, Dagger-Hilt, FTS5, WorkManager</span>
+      <span class="r-skill-cat">Tools</span>
+      <span class="r-skill-val">Android Studio, Git, Bitrise, GitHub Actions, XCode, VS Code, CI/CD</span>
+      <span class="r-skill-cat">Core</span>
+      <span class="r-skill-val">Clean Architecture, OOP, Data Structures, Algorithms, Offline-First, Multi-Module Architecture</span>
+    </div>
+  </div>
+
+  <!-- Achievements -->
+  <div class="r-section">
+    <div class="r-title">Competitive Programming & Achievements</div>
+    <div class="r-cp">
+      <div class="r-cp-card">
+        <div class="r-cp-platform">LeetCode</div>
+        <div class="r-cp-rating">Guardian</div>
+        <div class="r-cp-detail">Top 1.16% · @divyesh_11</div>
+      </div>
+      <div class="r-cp-card">
+        <div class="r-cp-platform">Codeforces</div>
+        <div class="r-cp-rating">Expert</div>
+        <div class="r-cp-detail">@divyesh_11</div>
+      </div>
+      <div class="r-cp-card">
+        <div class="r-cp-platform">CodeChef</div>
+        <div class="r-cp-rating">5★</div>
+        <div class="r-cp-detail">@divyesh_11</div>
+      </div>
+    </div>
+    <ul>
+      <li class="r-ach-item">Qualified for <strong>ICPC Regionals Amritapuri 2022</strong> — 66th rank among top 160 teams from 2000+ teams across India.</li>
+      <li class="r-ach-item">Secured ranks <strong>866, 903, 525, 484</strong> in Google Kickstart 2022 Rounds A, E, F, H — a global coding contest by Google.</li>
+      <li class="r-ach-item">Solved <strong>2100+ problems</strong> combined across LeetCode, Codeforces, CodeChef, and other platforms.</li>
+    </ul>
+  </div>
+
+  <!-- Education -->
+  <div class="r-section">
+    <div class="r-title">Education</div>
+    <div class="r-edu">
+      <div>
+        <div class="r-edu-degree">B.Tech in Computer Science & Engineering</div>
+        <div class="r-edu-inst">Indus University</div>
+        <div class="r-edu-meta">Jul 2019 – May 2023 · Gujarat, India</div>
+      </div>
+      <div class="r-edu-gpa">8.6 CGPA</div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

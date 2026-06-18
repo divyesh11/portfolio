@@ -1,0 +1,185 @@
+{
+  "identity": {
+    "name": "Divyesh Jivani",
+    "title": "Android Software Engineer",
+    "taglines": [
+      "Building apps that scale to millions",
+      "Clean Architecture advocate",
+      "Competitive programmer at heart",
+      "Android SDK specialist",
+      "Offline-first product builder"
+    ],
+    "location": "Bangalore, India",
+    "status": "Open to opportunities",
+    "summary": "Android Software Engineer with 3+ years building high-impact mobile products. I specialize in Kotlin, Jetpack Compose, and Clean Architecture — shipping apps used by 500K+ monthly active users. I bridge deep technical engineering (on-device OCR, audio processing, real-time GPS) with thoughtful product decisions. Outside work, I'm a competitive programmer with 2100+ problems solved and Guardian status on LeetCode (top 1.16%)."
+  },
+  "contact": {
+    "email": "divyeshjivani000@gmail.com",
+    "phone": "+919328330033",
+    "linkedin": "https://linkedin.com/in/divyesh-jivani",
+    "github": "https://github.com/divyesh11",
+    "leetcode": "https://leetcode.com/divyesh_11",
+    "codeforces": "https://codeforces.com/profile/divyesh_11",
+    "codechef": "https://codechef.com/users/divyesh_11"
+  },
+  "stats": {
+    "yearsExperience": "3+",
+    "monthlyActiveUsers": "500K+",
+    "problemsSolved": "2100+",
+    "playStoreRating": "4.4★"
+  },
+  "experience": [
+    {
+      "company": "Eka Care",
+      "companyUrl": "https://eka.care",
+      "role": "Software Engineer II",
+      "period": "Oct 2025 – Present",
+      "location": "Bangalore, India",
+      "current": true,
+      "highlights": [
+        "Led architecture and development of EkaScribe from scratch using Clean Architecture + MVVM, building a scalable multi-module app with clear separation of Data, Domain, and Presentation layers.",
+        "Built the Med-Assist SDK and EkaScribe SDK, enabling AI-powered appointment booking, medical query handling, and structured prescription generation from doctor–patient conversations.",
+        "Set up complete CI/CD pipeline with Bitrise and GitHub Actions, streamlining testing and releases."
+      ]
+    },
+    {
+      "company": "Eka Care",
+      "companyUrl": "https://eka.care",
+      "role": "Software Engineer I",
+      "period": "Oct 2024 – Sep 2025",
+      "location": "Bangalore, India",
+      "current": false,
+      "highlights": [
+        "Developed an optimized on-device OCR pipeline with FTS indexing, enabling fast medical record search for 500K+ monthly active users.",
+        "Implemented on-device audio quality detection, reducing poor-quality recordings by 70%.",
+        "Designed offline-first workflows using Room + FTS, reducing dependency on backend APIs for core user journeys.",
+        "Improved production stability to 99.8% crash-free sessions through better lifecycle management, Compose state handling, and monitoring improvements."
+      ]
+    },
+    {
+      "company": "Delta Software Pvt. Ltd.",
+      "companyUrl": null,
+      "role": "Software Engineer",
+      "period": "Jul 2023 – Oct 2024",
+      "location": "Gurugram, India",
+      "current": false,
+      "highlights": [
+        "Migrated a legacy Cordova app to a Kotlin-native Android app, improving location accuracy from 71% to 96.3% and eliminating third-party location service costs by building a fully native solution.",
+        "Implemented Foreground Services for continuous, high-accuracy real-time location tracking throughout the trip.",
+        "Formulated route optimization POC with custom algorithms and mapping APIs, achieving 19.2% operational cost savings by eliminating redundant routes.",
+        "Designed an on-device over-speeding alert system, resulting in a 35% reduction in over-speeding incidents."
+      ]
+    }
+  ],
+  "projects": {
+    "personal": [
+      {
+        "name": "Cylo — Period & Cycle Tracker",
+        "tagline": "Offline-first menstrual health app",
+        "description": "Built Cylo from the ground up — an offline-first menstrual health app for period prediction, fertility tracking, and AI-powered health insights. Privacy-focused architecture means all sensitive data stays on-device. Serving users across multiple countries.",
+        "metrics": ["100K+ users", "4.4★ Play Store", "Multi-country"],
+        "stack": ["Kotlin", "Jetpack Compose", "RoomDB", "Firebase", "MVVM"],
+        "period": "Jan 2025 – Present",
+        "playStoreUrl": "https://play.google.com/store/apps/details?id=cylo.care",
+        "githubUrl": null,
+        "featured": true
+      },
+      {
+        "name": "TheSecureNote",
+        "tagline": "Notes that only you can read.write.modify.",
+        "description": "A zero-knowledge encrypted notepad that runs entirely in the browser. No accounts, no tracking, no ads. Uses AES-256-GCM encryption with PBKDF2 key derivation — military-grade security with instant URL-based access. Supports unlimited sections for notes, passwords, and ideas.",
+        "metrics": ["Live product", "Paid tiers", "Zero-knowledge"],
+        "stack": ["JavaScript", "AES-256-GCM", "PBKDF2", "Cloudflare Edge"],
+        "period": "2024",
+        "playStoreUrl": null,
+        "githubUrl": null,
+        "websiteUrl": "https://thesecurenote.com",
+        "featured": true
+      }
+    ],
+    "professional": [
+      {
+        "name": "EkaScribe: AI Medical Scribe",
+        "description": "AI-powered medical scribe app built from scratch. Generates structured prescriptions from doctor–patient conversations. Architected as a multi-module app with Med-Assist SDK and EkaScribe SDK.",
+        "impact": "Multi-module SDK shipped",
+        "stack": ["Kotlin", "Jetpack Compose", "Clean Architecture", "MVVM", "Dagger-Hilt"],
+        "playStoreUrl": "https://play.google.com/store/apps/details?id=eka.care.scribe"
+      },
+      {
+        "name": "Eka Doc: EMR/EHR, Medical AI",
+        "description": "Doctor-facing healthcare platform with 500K+ MAU. Led on-device OCR pipeline with FTS indexing, audio quality detection (↓70% poor recordings), and offline-first Room workflows.",
+        "impact": "500K+ MAU, 99.8% crash-free",
+        "stack": ["Kotlin", "Jetpack Compose", "RoomDB", "FTS5", "Dagger-Hilt"],
+        "playStoreUrl": "https://play.google.com/store/apps/details?id=eka.care.doctor"
+      },
+      {
+        "name": "Eka: Health AI, ABHA, Records",
+        "description": "Patient-facing health record management app with ABHA integration. Offline-first architecture ensures core journeys work without internet.",
+        "impact": "500K+ MAU",
+        "stack": ["Kotlin", "Jetpack Compose", "RoomDB", "Firebase"],
+        "playStoreUrl": "https://play.google.com/store/apps/details?id=eka.care"
+      },
+      {
+        "name": "eTMS Drive V2",
+        "description": "Fleet management driver app migrated from Cordova to Kotlin-native. Built Foreground Services for real-time GPS tracking and on-device over-speeding alerts.",
+        "impact": "Location accuracy 71%→96.3%, ↓35% speeding incidents",
+        "stack": ["Kotlin", "Foreground Services", "Google Maps SDK", "Room"],
+        "playStoreUrl": "https://play.google.com/store/apps/details?id=com.etmsdriver.app2"
+      }
+    ]
+  },
+  "skills": {
+    "languages": ["Kotlin", "Java", "C++", "C", "SQLite", "JavaScript"],
+    "technologies": ["Jetpack Compose", "Kotlin Multiplatform", "Firebase", "MVVM", "RoomDB", "Dagger-Hilt", "FTS5", "Foreground Services", "WorkManager"],
+    "tools": ["Android Studio", "Git", "VS Code", "Bitrise", "GitHub Actions", "CI/CD", "XCode", "Wrangler"],
+    "core": ["Clean Architecture", "Object-Oriented Programming", "Data Structures & Algorithms", "Offline-First Design", "Multi-Module Architecture"]
+  },
+  "competitiveProgramming": {
+    "summary": "2100+ problems solved across platforms",
+    "profiles": [
+      {
+        "platform": "LeetCode",
+        "handle": "divyesh_11",
+        "rating": "Guardian",
+        "detail": "Top 1.16%",
+        "url": "https://leetcode.com/divyesh_11",
+        "color": "#FFA116"
+      },
+      {
+        "platform": "Codeforces",
+        "handle": "divyesh_11",
+        "rating": "Expert",
+        "detail": "Rated competitive programmer",
+        "url": "https://codeforces.com/profile/divyesh_11",
+        "color": "#1F8BFF"
+      },
+      {
+        "platform": "CodeChef",
+        "handle": "divyesh_11",
+        "rating": "5★",
+        "detail": "Top-tier rating",
+        "url": "https://codechef.com/users/divyesh_11",
+        "color": "#5B4638"
+      }
+    ],
+    "achievements": [
+      {
+        "title": "ICPC Regionals Amritapuri 2022",
+        "detail": "66th rank among top 160 teams selected out of 2000+ teams across India"
+      },
+      {
+        "title": "Google Kickstart 2022",
+        "detail": "Ranks 866, 903, 525, 484 in Rounds A, E, F, H — global-level competition hosted by Google"
+      }
+    ]
+  },
+  "education": [
+    {
+      "institution": "Indus University",
+      "degree": "B.Tech in Computer Science & Engineering",
+      "gpa": "8.6 CGPA",
+      "period": "Jul 2019 – May 2023",
+      "location": "Gujarat, India"
+    }
+  ]
+}
